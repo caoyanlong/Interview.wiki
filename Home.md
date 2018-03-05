@@ -3,13 +3,10 @@ Welcome to the Interview wiki!
 探探面试：
 1. android绘制框架 
 2. Event事件机制
-dispatchOnTouchEvent onInterupetOnTouchEvent onTouchEvent  
-
-onClick 在onTouch之后，if（onTouch return true ） onClick 就不执行了
-
-view 默认消费掉onTouchEvent。clickable 有区别 button true textView false。
-
-设置了setOnTouchListener-> onTouch ->return true;-> onTouchEvent 不会被调用。
+*     dispatchOnTouchEvent onInterupetOnTouchEvent onTouchEvent  
+*     onClick 在onTouch之后，if（onTouch return true ） onClick 就不执行了
+*     view 默认消费掉onTouchEvent。clickable 有区别 button true textView false。
+*     设置了setOnTouchListener-> onTouch ->return true;-> onTouchEvent 不会被调用。
 
 3. A activity 里面start B activity，A B各自的生命周期调用顺序，activity启动模式 
 4. 动画基础，动画的种类，基于某种轨迹（比如抛物线）的动画怎么实现  
@@ -36,7 +33,7 @@ view 默认消费掉onTouchEvent。clickable 有区别 button true textView fals
   Volley. HttpUrlConnect 和httpClient 只支持http 请求 请求数据量小  
 
 10.网络常见状态码
-200 请求成功
-400, Bad Request, 语法错误，服务器无法理解，页面域名不存在或者请求错误
-404 not found  用户输入的链接 无效
-500, Internal Server Error 服务器内部错误
+* 200 请求成功
+* 400, Bad Request, 语法错误，服务器无法理解，页面域名不存在或者请求错误
+* 404 not found  用户输入的链接 无效
+* 500, Internal Server Error 服务器内部错误
